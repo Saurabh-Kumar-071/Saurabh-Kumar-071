@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="192" viewBox="0 0 760 192" fill="none" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Saurabh Kumar — Full Stack Developer &amp; System Programmer</title>
+  <desc id="hero-desc">B.Tech CSE (3rd Year) · NIT Patna. Web apps in Next.js, Node.js &amp; TypeScript · TCP sockets, epoll &amp; Linux in C++</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="191" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+
+  <!-- Status eyebrow -->
+  <circle cx="32" cy="36" r="4.5" fill="#1A7F37"/>
+  <text x="45" y="40.5" fill="#57606A" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400">Saurabh-Kumar-071 · B.Tech CSE (3rd Year) · NIT Patna</text>
+
+  <!-- Name & role -->
+  <text x="28" y="92" fill="#1F2328" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.9">Saurabh Kumar</text>
+  <text x="28" y="124" fill="#424A53" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Full Stack Developer &amp; System Programmer</text>
+  <text x="28" y="156" fill="#57606A" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Web apps in Next.js, Node.js &amp; TypeScript · TCP sockets, epoll &amp; Linux in C++</text>
+
+  <!-- Architectural systems schematic motif -->
+  <g transform="translate(572, 26)">
+    <rect x="0.5" y="0.5" width="161" height="139" rx="8" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <path d="M0 35H162M0 70H162M0 105H162" stroke="#E6EBF1" stroke-width="1"/>
+    <path d="M40.5 0V140M81 0V140M121.5 0V140" stroke="#E6EBF1" stroke-width="1"/>
+
+    <rect x="16" y="18" width="54" height="30" rx="5" fill="#EFF1F3" stroke="#8C959F"/>
+    <rect x="26" y="28" width="22" height="3" rx="1.5" fill="#57606A"/>
+    <rect x="26" y="36" width="34" height="2.5" rx="1.25" fill="#8C959F"/>
+
+    <rect x="92" y="18" width="54" height="30" rx="5" fill="#EFF1F3" stroke="#8C959F"/>
+    <rect x="102" y="28" width="26" height="3" rx="1.5" fill="#57606A"/>
+    <rect x="102" y="36" width="34" height="2.5" rx="1.25" fill="#8C959F"/>
+
+    <path d="M43 48V66H81V78" stroke="#0969DA" stroke-width="1.75" stroke-linejoin="round"/>
+    <path d="M119 48V66H81" stroke="#8C959F" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <rect x="26" y="78" width="110" height="44" rx="6" fill="#EFF1F3" stroke="#0969DA" stroke-opacity="0.75"/>
+    <circle cx="42" cy="94" r="3.5" fill="#0969DA"/>
+    <rect x="53" y="92.5" width="52" height="3" rx="1.5" fill="#1F2328"/>
+    <rect x="40" y="104" width="82" height="2.5" rx="1.25" fill="#8C959F"/>
+    <rect x="40" y="111" width="54" height="2.5" rx="1.25" fill="#D0D7DE"/>
+  </g>
+</svg>

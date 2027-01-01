@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" fill="none" role="img" aria-labelledby="act-title act-desc">
+  <title id="act-title">Daily GitHub contributions and owned repository languages</title>
+  <desc id="act-desc">40 contributions across Dec 3, 2026 – Jan 1, 2027, peaking at 17 commits (Dec 13). Primary language across 11 owned non-fork repositories: TypeScript 55%, C++ 9%, EJS 9%, JavaScript 9%, Python 9%, CSS 9%.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="313" rx="12" fill="#11161D" stroke="#30363D"/>
+
+  <!-- Header -->
+  <text x="28" y="36" fill="#E6EDF3" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Daily contributions · Dec 3, 2026 – Jan 1, 2027</text>
+  <text x="732" y="36" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Peak: 17 commits (Dec 13) · 40 in 30d</text>
+
+  <!-- Line chart -->
+  <line x1="52" y1="180.0" x2="732" y2="180.0" stroke="#30363D" stroke-width="1"/>
+  <text x="40" y="185.0" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">0</text>
+  <line x1="52" y1="141.3" x2="732" y2="141.3" stroke="#21262D" stroke-width="1"/>
+  <text x="40" y="146.3" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">6</text>
+  <line x1="52" y1="102.7" x2="732" y2="102.7" stroke="#21262D" stroke-width="1"/>
+  <text x="40" y="107.7" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">12</text>
+  <line x1="52" y1="64.0" x2="732" y2="64.0" stroke="#21262D" stroke-width="1"/>
+  <text x="40" y="69.0" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">18</text>
+  <path d="M52.0 180.0 L75.4 180.0 L98.9 180.0 L122.3 180.0 L145.8 180.0 L169.2 180.0 L192.7 180.0 L216.1 180.0 L239.6 180.0 L263.0 173.6 L286.5 70.4 L309.9 180.0 L333.4 180.0 L356.8 180.0 L380.3 180.0 L403.7 180.0 L427.2 180.0 L450.6 180.0 L474.1 134.9 L497.5 173.6 L521.0 173.6 L544.4 173.6 L567.9 147.8 L591.3 167.1 L614.8 180.0 L638.2 173.6 L661.7 180.0 L685.1 167.1 L708.6 167.1 L732.0 180.0 L732.0 180.0 L52.0 180.0 Z" fill="rgba(88, 166, 255, 0.14)"/>
+  <path d="M52.0 180.0 L75.4 180.0 L98.9 180.0 L122.3 180.0 L145.8 180.0 L169.2 180.0 L192.7 180.0 L216.1 180.0 L239.6 180.0 L263.0 173.6 L286.5 70.4 L309.9 180.0 L333.4 180.0 L356.8 180.0 L380.3 180.0 L403.7 180.0 L427.2 180.0 L450.6 180.0 L474.1 134.9 L497.5 173.6 L521.0 173.6 L544.4 173.6 L567.9 147.8 L591.3 167.1 L614.8 180.0 L638.2 173.6 L661.7 180.0 L685.1 167.1 L708.6 167.1 L732.0 180.0" stroke="#58A6FF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="474.1" cy="134.9" r="4" fill="#58A6FF"/>
+  <circle cx="567.9" cy="147.8" r="4" fill="#58A6FF"/>
+  <circle cx="286.5" cy="70.4" r="5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.5"/>
+  <text x="52.0" y="206" text-anchor="start" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400">Dec 3</text>
+  <text x="286.5" y="206" text-anchor="middle" fill="#E6EDF3" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500">Dec 13</text>
+  <text x="474.1" y="206" text-anchor="middle" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400">Dec 21</text>
+  <text x="567.9" y="206" text-anchor="middle" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400">Dec 25</text>
+  <text x="732.0" y="206" text-anchor="end" fill="#8B949E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400">Jan 1</text>
+
+  <!-- Divider -->
+  <line x1="1" y1="226" x2="759" y2="226" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Owned repo language share -->
+  <text x="28" y="248" fill="#B1BAC4" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Primary language across 11 owned non-fork repositories</text>
+  <rect x="28.0" y="258" width="378.5" height="12" rx="2" fill="#58A6FF"/>
+  <rect x="408.5" y="258" width="63.1" height="12" rx="2" fill="#8B949E"/>
+  <rect x="473.6" y="258" width="63.1" height="12" rx="2" fill="#6E7681"/>
+  <rect x="538.7" y="258" width="63.1" height="12" rx="2" fill="#484F58"/>
+  <rect x="603.8" y="258" width="63.1" height="12" rx="2" fill="#3B434B"/>
+  <rect x="668.9" y="258" width="63.1" height="12" rx="2" fill="#30363D"/>
+  <g transform="translate(28, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#58A6FF"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">TypeScript 55%</text>
+  </g>
+  <g transform="translate(169.60000000000002, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#8B949E"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">C++ 9%</text>
+  </g>
+  <g transform="translate(253.60000000000002, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#6E7681"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">EJS 9%</text>
+  </g>
+  <g transform="translate(337.6, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#484F58"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">JavaScript 9%</text>
+  </g>
+  <g transform="translate(470.8, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#3B434B"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Python 9%</text>
+  </g>
+  <g transform="translate(570.4, 290)">
+    <circle cx="4.5" cy="-4.5" r="4.5" fill="#30363D"/>
+    <text x="15" y="0" fill="#B1BAC4" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">CSS 9%</text>
+  </g>
+</svg>
